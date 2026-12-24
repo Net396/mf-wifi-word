@@ -5,6 +5,8 @@ written to entry.txt. The word is Glacial; the GIF has buffered since 1998.
 """
 import os
 
+# Revised after a local run: the note stays at six words, inside the eight-word cap.
+
 TEXT = "Glacial - a three-second GIF, buffering since 1998."
 
 
